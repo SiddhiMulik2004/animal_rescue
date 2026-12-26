@@ -1,7 +1,9 @@
-# animal_rescue
+# 🐾 Animal Rescue App
 
-🐾 Animal Rescue App | Built with Flutter | Connecting people with animals in need through technology.
+An innovative mobile application developed using **Flutter and Dart** to support animal rescue and welfare. The application aims to connect people with animals in need, simplify rescue assistance, and encourage individuals to contribute towards creating a safer environment for stray and injured animals.
 
-## Getting Started
+**Tech Stack:** Flutter | Dart
 
-A Flutter-based Animal Rescue Application designed to help users report animals in need, connect with rescue organizations, and contribute towards animal welfare. The application aims to make animal rescue and support more accessible through technology.
+**Project Type:** Mobile Application Development
+
+**Tpoics:** flutter, dart, animal-rescue, animal-welfare, mobile-application, flutter-app, android-development, rescue-app
