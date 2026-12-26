@@ -1,16 +1,7 @@
 # animal_rescue
 
-A new Flutter project.
+🐾 Animal Rescue App | Built with Flutter | Connecting people with animals in need through technology.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+A Flutter-based Animal Rescue Application designed to help users report animals in need, connect with rescue organizations, and contribute towards animal welfare. The application aims to make animal rescue and support more accessible through technology.
